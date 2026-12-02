@@ -1,0 +1,47 @@
+/* ── JOIN / READY BANNER (Figma 8995:29390, 390×240) ── */
+.join {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 45px 24px;
+  background: #fff;
+}
+.join__box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 24px 14px;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #FF6A93 0%, #F65383 100%);
+  box-shadow: 0 0 20px #fff;
+  color: #fff;
+  text-align: center;
+}
+.join__lead {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 19px;
+}
+.join__offer {
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 28px;
+}
+.join__old {
+  position: relative;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.7);
+}
+.join__old::after {
+  content: "";
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  top: 12px;
+  height: 2px;
+  background: #fff;
+}

@@ -1,0 +1,283 @@
+/* ── GIFT: «BUY NOW = GET AN EXTRA GIFT» (Figma 8995:30167, 390×1225) ── */
+.gift {
+  position: relative;
+  padding: 40px 0 35.72px;
+  background: #fff;
+  color: #1c1c1c;
+}
+
+/* заголовок */
+.gift__title {
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 41px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #1c1c1c;
+}
+.gift__grad {
+  background: linear-gradient(90deg, #FF6A93 0%, #F65383 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* картки курсів */
+.gift__cards {
+  position: relative;
+  height: 240px;
+  margin-top: 19px;
+}
+.gift__card {
+  position: absolute;
+  border: 4px solid #fbf7f6;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, .25);
+}
+.gift__card::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  box-shadow: inset 0 0 6px 3px rgba(0, 0, 0, .06);
+  pointer-events: none;
+}
+.gift__card--l {
+  left: 8.59px; top: 32.35px;
+  width: 126.105px; height: 212.256px;
+  background: #edebec;
+  transform: rotate(-3deg) skewX(.61deg);
+}
+.gift__card--r {
+  left: 255.07px; top: 32.02px;
+  width: 126.11px; height: 212.185px;
+  background: #0a0a0a;
+  transform: rotate(3deg) skewX(-.61deg);
+}
+.gift__card--c {
+  left: 126px; top: 0;
+  width: 138px; height: 255px;
+  background: #9a9a9a;
+}
+.gift__card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gift__card-txt {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+}
+.gift__card--l .gift__card-txt { left: -10.79px; top: 104.31px; width: 139.305px; }
+.gift__card--r .gift__card-txt { left: -9.29px; top: 108.01px; width: 136.854px; }
+.gift__card--c .gift__card-txt { left: -5px; top: 139px; width: 139px; }
+
+.gift__card-name {
+  font-family: 'League Gothic', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+.gift__card-name--l { width: 98px; font-size: 28px; line-height: 26px; color: #131313; }
+.gift__card-name--r { width: 125.64px; font-size: 28.882px; line-height: 27.438px; color: #d62500; }
+.gift__card-name--c { font-size: 28.421px; line-height: 27px; color: #191919; white-space: nowrap; }
+.gift__c-pink { color: #f74692; }
+.gift__c-red { color: #ff0004; }
+.gift__c-white { color: #fff; }
+.gift__c-green { color: #1b770f; }
+.gift__nw { white-space: nowrap; }
+
+.gift__card-sub {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 16px;
+  color: #000;
+}
+.gift__card-sub--l { width: 95.07px; }
+.gift__card-sub--r { width: 93.39px; color: #fff; }
+.gift__card-sub--c { width: 95px; font-size: 14px; }
+
+/* бонус «+2 sessions» */
+.gift__bonus {
+  position: relative;
+  height: 62px;
+  margin: 0 24px;
+  border-radius: 22px;
+  background: linear-gradient(90deg, #FF6A93 0%, #F65383 100%);
+  box-shadow: 0 4px 7.5px rgba(0, 0, 0, .1);
+}
+.gift__bonus-txt {
+  position: absolute;
+  left: 129px;
+  top: 8px;
+  width: 206px;
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 23px;
+  text-transform: uppercase;
+  color: #fff;
+}
+.gift__thumb {
+  position: absolute;
+  width: 81.364px;
+  height: 44.186px;
+  border: .94px solid #fff;
+  border-radius: 8.427px;
+  background: rgba(255, 255, 255, .2);
+  overflow: hidden;
+}
+.gift__thumb img { position: absolute; object-fit: cover; }
+.gift__thumb--1 { left: -12.469px; top: -5.97px; transform: rotate(-11.26deg); }
+.gift__thumb--1 img { left: -.94px; top: -1.88px; width: 81.971px; height: 46.904px; }
+.gift__thumb--2 { left: 37.569px; top: 17.099px; transform: rotate(13.67deg); }
+.gift__thumb--2 img { left: -4.54px; top: -2px; width: 86.189px; height: 48.16px; }
+
+/* підзаголовок */
+.gift__head {
+  margin: 14px 24px 0;
+  text-align: center;
+}
+.gift__h {
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 26px;
+  text-transform: uppercase;
+  color: #1c1c1c;
+}
+.gift__c-accent { color: #f95b88; }
+.gift__sub {
+  margin-top: 8px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  line-height: 16px;
+  color: #000;
+}
+
+/* мокап з підписами */
+.gift__mock {
+  position: relative;
+  height: 199px;
+  margin-top: 32px;
+}
+.gift__mock-in {
+  position: absolute;
+  left: 0;
+  top: -16px;
+  width: 390px;
+  height: 216px;
+  overflow: hidden;
+}
+.gift__mock-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.gift__arw { position: absolute; }
+.gift__arw img { position: absolute; }
+.gift__arw--1 { left: 6.284px; top: 55.043px; width: 14.446px; height: 21.02px; transform: rotate(-23.6deg); }
+.gift__arw--1 img { left: -2.852px; top: -.736px; width: 17.811px; height: 22.494px; }
+.gift__arw--2 { left: 74.613px; top: 184.235px; width: 15.567px; height: 20.111px; transform: rotate(-16.48deg) scaleY(-1); }
+.gift__arw--2 img { left: -4.992px; top: -.736px; width: 21.073px; height: 21.584px; }
+.gift__arw--3 { left: 316.9px; top: 87.74px; width: 28.507px; height: 26.918px; }
+.gift__arw--3 img { left: -.738px; top: -.738px; width: 29.981px; height: 29.965px; }
+.gift__arw--4 { left: 346.99px; top: 188.38px; width: 21.25px; height: 17.95px; transform: rotate(140.23deg) scaleX(-1) skewX(.29deg); }
+.gift__arw--5 { left: 50.047px; top: 9.147px; width: 21.316px; height: 17.906px; transform: rotate(-100.25deg) scaleX(-1) skewX(-.1deg); }
+.gift__arw--4 img,
+.gift__arw--5 img { left: 0; top: 0; width: 100%; height: 100%; }
+
+.gift__lbl {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Kalam', cursive;
+  font-weight: 700;
+  font-size: 12.757px;
+  line-height: 10.935px;
+  text-transform: lowercase;
+  text-align: center;
+  color: #000;
+}
+.gift__lbl--cues    { left: 44px;     top: 8px;       width: 125px;    height: 24px; }
+.gift__lbl--tracker { left: 323.39px; top: 93.444px;  width: 58.318px; height: 23.692px; }
+.gift__lbl--start   { left: 254px;    top: 186.36px;  width: 94px;     height: 24px; }
+.gift__lbl--video   { left: 71px;     top: 183px;     width: 94px;     height: 24px; }
+.gift__lbl--journal { left: 9px;      top: 48.364px;  width: 63.785px; height: 27.336px; }
+
+/* пункти 01–04 */
+.gift__list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 14px;
+  padding: 0 24px;
+}
+.gift__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.gift__num {
+  flex: none;
+  width: 43.688px;
+  height: 34.752px;
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 34.752px;
+  color: rgba(246, 83, 131, .2);
+  white-space: nowrap;
+  margin-top: 1px;
+  text-indent: -2.16px;
+  transform-origin: 0 50%;
+}
+.gift__item--w .gift__num { width: 56.791px; }
+/* у Figma «02» і «04» стиснуті по ширині під рамку цифри */
+.gift__num--sq2 { transform: scaleX(.813); }
+.gift__num--sq4 { transform: scaleX(.964); }
+.gift__item-txt {
+  flex: 1 1 0;
+  min-width: 0;
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: #000;
+}
+.gift__item-txt b {
+  display: block;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 22.86px;
+  color: #f65383;
+}
+
+/* кнопка */
+.gift__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 339px;
+  height: 57.281px;
+  margin: 14px auto 0;
+  padding: 14px 3px 14px 8px;
+  border-radius: 49.61px;
+  background: linear-gradient(90deg, #FF6A93 0%, #F65383 100%);
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  text-align: center;
+  color: #fff;
+}

@@ -1,0 +1,38 @@
+/* ── BASE ──
+   Макет Figma: кадр 390px (файл «Zubalenok New Products», секція 25/11).
+   .page має фіксовану ширину 390px і масштабується через zoom: var(--z)
+   (--z = min(clientWidth, 440) / 390, скрипт у <head>), тож максимум 440px. */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #141318;
+  font-family: 'Source Sans 3', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, h5, p, ul, ol, figure { margin: 0; padding: 0; }
+h1, h2, h3, h4, h5 { font-weight: inherit; font-size: inherit; }
+ul, ol { list-style: none; }
+img, svg, video { display: block; max-width: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; cursor: pointer; }
+
+.page {
+  position: relative;
+  width: 390px;
+  margin: 0 auto;
+  zoom: var(--z, 1);
+  overflow: hidden;
+  background: #fff;
+  padding-bottom: 221px; /* місце під фіксовану панель .bar (Figma «btn», 221px) */
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Обгортка-посилання на офер навколо цін і бейджів: не змінює верстку,
+   робить весь вміст клікабельним (data-pay підставляє посилання оплати). */
+.pay-link { display: contents; cursor: pointer; }

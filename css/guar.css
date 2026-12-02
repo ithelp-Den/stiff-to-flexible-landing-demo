@@ -1,0 +1,63 @@
+/* ── GUAR: золотий блок гарантії (Figma 8995:28978, 390×253) ── */
+.guar {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: linear-gradient(269.548deg, #E7BF73 6.7026%, #FFF2AF 46.034%, #D2B988 98.772%);
+  color: #1d1d1d;
+}
+.guar__top {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
+  text-align: center;
+  color: #1d1d1d;
+}
+.guar__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 83px;
+}
+/* печатка в Figma — растрова графіка (маска PNG, заливка #1f1f1f) */
+.guar__badge {
+  flex: none;
+  width: 102px;
+  height: 102px;
+}
+.guar__title {
+  flex: 1 1 0;
+  min-width: 0;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 1.06;
+  text-transform: uppercase;
+  color: #2a271d;
+}
+.guar__pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 54px;
+  margin-top: 10px;
+  border-radius: 100px;
+  background: #1d1d1d;
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  line-height: 1.05;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+}
+.guar__note {
+  margin-top: 10px;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+  color: #1d1d1d;
+}

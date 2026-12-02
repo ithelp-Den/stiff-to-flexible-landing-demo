@@ -1,0 +1,214 @@
+/* ── INC: «What courses are included?» (Figma 8995:29096, 390×1124) ── */
+.inc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 24px;
+  background: #fff;
+}
+.inc__title {
+  width: 342px;
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 37px;
+  line-height: 40px;
+  letter-spacing: 0.74px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #000;
+}
+
+/* стрічка скріншотів уроків (безшовний марквіз) */
+.inc__strip {
+  width: 390px;
+  height: 154px;
+  margin: 0 -24px;
+  overflow: hidden;
+}
+.inc__track {
+  display: flex;
+  gap: 14px;
+  width: max-content;
+  height: 154px;
+  transform: translate3d(-985px, 0, 0);
+  animation: inc-marquee 60s linear infinite;
+  will-change: transform;
+}
+@keyframes inc-marquee {
+  from { transform: translate3d(-985px, 0, 0); }
+  to { transform: translate3d(-3359px, 0, 0); } /* -985 − (2360 + 14) */
+}
+@media (prefers-reduced-motion: reduce) {
+  .inc__track { animation: none; }
+}
+.inc__shot {
+  flex: none;
+  width: 279px;
+  height: 154px;
+  border: 1.26px solid rgba(255, 255, 255, .1);
+  border-radius: 12px;
+  object-fit: cover;
+}
+.inc__shot--wide { width: 309px; border-color: #fff; }
+.inc__shot--soft { border-color: rgba(255, 255, 255, .2); }
+
+/* переваги */
+.inc__feats {
+  width: 342px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.inc__feat {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #000;
+}
+.inc__progs {
+  position: relative;
+  flex: none;
+  width: 166px;
+  height: 70.53px;
+}
+.inc__prog {
+  position: absolute;
+  top: 0;
+  width: 51.27px;
+  height: 70.53px;
+  border-radius: 5.08px;
+  box-shadow: 0 4px 9.9px rgba(0, 0, 0, .23);
+  object-fit: cover;
+}
+.inc__prog--1 { left: 0; }
+.inc__prog--2 { left: 58.86px; }
+.inc__prog--3 { left: 114.73px; }
+.inc__ic {
+  flex: none;
+  width: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.inc__ic--cal { width: 49px; }
+.inc__ic img { flex: none; }
+.inc__ftext {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inc__fttl {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 23px;
+}
+.inc__fttl--caps { line-height: 18px; text-transform: uppercase; }
+.inc__fdesc {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 15px;
+  position: relative;
+  top: 1px;
+}
+
+/* сітка відеокарток 2×2 */
+.inc__grid {
+  width: 342px;
+  display: grid;
+  grid-template-columns: 167px 167px;
+  gap: 8px;
+}
+.inc__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  height: 189px;
+  padding-top: 14px;
+  border: 1px solid #F65383;
+  border-radius: 20px;
+  background: #fff;
+}
+.inc__ctitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 165px;
+  height: 46px;
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 23px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #1D1D1D;
+}
+.inc__ctitle--indent { text-indent: 5px; } /* у Figma текст починається з пробілу */
+.inc__card--bonus {
+  border-color: #FFA1BD;
+  background: linear-gradient(90deg, #FF6A93 0%, #F65383 100%);
+}
+.inc__chead {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 165px;
+  height: 46px;
+}
+.inc__card--bonus .inc__ctitle {
+  width: auto;
+  justify-content: flex-start;
+  text-align: left;
+  color: #fff;
+  white-space: nowrap;
+}
+.inc__gift { flex: none; width: 32px; height: 34.68px; }
+
+.inc__video {
+  position: relative;
+  flex: none;
+  width: 165px;
+  height: 119px;
+  border: 1px solid #717171;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #000;
+  transform: translateZ(0); /* обрізка відео по радіусу в Safari */
+}
+.inc__video video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.inc .video-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  cursor: pointer;
+  transition: opacity .2s;
+}
+.inc .video-overlay.is-playing { opacity: 0; }
+.inc .video-play-btn {
+  position: absolute;
+  left: 70.14px;
+  top: 40.52px;
+  width: 38.67px;
+  height: 39.42px;
+  border-radius: 50%;
+  background: rgba(249, 82, 131, .13);
+  box-shadow: 0 0 33px rgba(241, 144, 196, .66), inset 0 0 0 1px #fff;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  pointer-events: none;
+}
+.inc .video-play-btn svg { display: block; width: 100%; height: 100%; }
+.inc .video-overlay:active .video-play-btn { transform: scale(.94); }

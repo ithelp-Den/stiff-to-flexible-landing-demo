@@ -1,0 +1,67 @@
+/* ── WHY THIS PROGRAM IS PERFECT FOR YOU? (Figma 8995:28990, 390×700) ── */
+.why {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 24px;
+  background: #fff;
+}
+.why__title {
+  position: relative;
+  top: 1px; /* вирівнювання базової лінії під рендер Figma */
+  width: 100%;
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: 0.64px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #000;
+}
+.why__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+}
+.why__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 8px 14px;
+  /* обводка в Figma — градієнт #717171 → прозорий згори донизу */
+  border: 1px solid transparent;
+  border-radius: 20px;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(to bottom, #717171, rgba(113, 113, 113, 0)) border-box;
+  text-align: center;
+}
+.why__card--center { justify-content: center; }
+.why__img {
+  flex: none;
+  height: 98px;
+  /* маска з Figma: непрозоро до 75.56%, далі плавно в нуль донизу */
+  -webkit-mask-image: linear-gradient(to bottom, #000 75.5554%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 75.5554%, transparent 100%);
+}
+.why__q {
+  width: 100%;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 18px;
+  color: #F65383;
+}
+.why__a {
+  width: 100%;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  color: #000;
+}

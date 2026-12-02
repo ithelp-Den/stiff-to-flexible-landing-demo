@@ -1,0 +1,100 @@
+/* ── FAQ (Figma 8995:29394, 390×587) ── */
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 40px 24px;
+  background: #fff;
+}
+.faq__title {
+  font-family: 'Onest', sans-serif;
+  font-weight: 800;
+  font-size: 37px;
+  line-height: 40px;
+  letter-spacing: 0.74px;
+  text-transform: uppercase;
+  color: #000;
+}
+.faq__list { display: flex; flex-direction: column; }
+.faq__item { position: relative; }
+.faq__item + .faq__item { margin-top: 48px; }
+.faq__item + .faq__item::before {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  top: -24.5px;
+  height: 1px;
+  border-radius: 1px;
+  background: rgba(0, 0, 0, .28);
+}
+.faq__q {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.faq__icon { flex: 0 0 auto; width: 35px; height: 34px; transform: scaleY(-1); } /* у Figma шар віддзеркалений */
+.faq__text {
+  flex: 1 1 0;
+  min-width: 0;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  color: #000;
+}
+.faq__chev {
+  flex: 0 0 auto;
+  width: 23px;
+  height: 13.621px;
+  transition: transform .3s ease;
+}
+.faq__item.is-open .faq__chev { transform: rotate(180deg); }
+
+/* відповідь: висоту анімує scripts/faq.js */
+.faq__a { overflow: hidden; transition: height .35s ease; }
+.faq__item:not(.is-open) .faq__a { height: 0; }
+.faq__chat {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding-top: 14px;
+}
+.faq__bubble {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: flex-end;
+}
+.faq__bubble p {
+  flex: 1 1 0;
+  min-width: 0;
+  margin-right: -29px;
+  padding: 12px;
+  border-radius: 24px;
+  background: #ddd;
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 16px;
+  color: #000;
+}
+.faq__bubble a { color: #F65383; text-decoration: underline; }
+.faq__tail {
+  position: relative;
+  flex: 0 0 auto;
+  width: 35.324px;
+  height: 26px;
+  margin-right: 1.176px;
+}
+.faq__avatar {
+  flex: 0 0 auto;
+  width: 59px;
+  height: 59px;
+  border-radius: 50%;
+  background: #ddd;
+  object-fit: cover;
+}
